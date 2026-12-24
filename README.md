@@ -1,5 +1,5 @@
 Layanan Antrean Kampus
-Status: diperbarui miskiah-git
+Status: profil anggota lengkap, diperbarui bersama oleh tim
 ## Deskripsi Aplikasi
 
 Layanan Antrean Kampus merupakan aplikasi yang dirancang untuk membantu pengelolaan antrean layanan di lingkungan kampus. Aplikasi ini bertujuan mempermudah mahasiswa dalam memperoleh layanan secara teratur serta membantu petugas dalam mengelola antrean.
@@ -27,4 +27,4 @@ Petunjuk menjalankan aplikasi belum tersedia.
 5. Perubahan kode harus diperiksa sebelum digabungkan ke branch utama.
 6. Dilarang mengunggah informasi sensitif seperti password, token, dan private key.
 - Terverifikasi clone & akses Git oleh miskiah (NIM-DISAMARKAN)
-- NovalAditya083111 (adityapangestu390@gmail.com)
+- NovalAditya083111 (adityapangestu390@gmail.com) 
