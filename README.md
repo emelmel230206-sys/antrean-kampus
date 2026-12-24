@@ -1,5 +1,6 @@
 Layanan Antrean Kampus
-Status: profil anggota lengkap, diperbarui mustiko-git
+Status: profil anggota lengkap, diperbarui bersama oleh tim
+
 ## Deskripsi Aplikasi
 
 Layanan Antrean Kampus merupakan aplikasi yang dirancang untuk membantu pengelolaan antrean layanan di lingkungan kampus. Aplikasi ini bertujuan mempermudah mahasiswa dalam memperoleh layanan secara teratur serta membantu petugas dalam mengelola antrean.
